@@ -1,0 +1,94 @@
+{
+  "allRecipesPage": {
+    "title": "Explore All Indian Recipes",
+    "subtitle": "Browse 50+ authentic dishes from across India",
+    "sections": {
+      "searchBarPlaceholder": "Search for recipes, ingredients, or regions...",
+      "filterLabels": [
+        "State",
+        "Festival",
+        "Cuisine Type"
+      ],
+      "recipeCardContent": [
+        "Title",
+        "Image",
+        "State",
+        "Rating"
+      ]
+    }
+  },
+  "festivalPage": {
+    "title": "Celebrate with Traditional Flavors",
+    "subtitle": "Recipes curated for Indian festivals",
+    "sections": {
+      "festivalCategories": [
+        "Diwali Specials",
+        "Holi Delights",
+        "Eid Feast",
+        "Onam Sadya"
+      ],
+      "descriptions": {
+        "Diwali": "Light up your festivals with these rich, sweet, and savory traditional delights.",
+        "Holi": "Colorful dishes for a colorful festival! Enjoy these sweet and spicy street food and main courses.",
+        "Eid": "Celebrate Eid with royal biryanis, rich gravies, and exquisite sweet treats.",
+        "Onam": "Experience the grand vegetarian feast with these traditional Kerala Sadya recipes."
+      },
+      "highlights": {
+        "Diwali": [
+          "f33821f1",
+          "a71ccc4e",
+          "3cd6470b"
+        ],
+        "Holi": [
+          "a46daee7",
+          "3f8c1baf",
+          "dbfa372d"
+        ],
+        "Eid": [
+          "e6f61650",
+          "014eb548",
+          "082ab30a"
+        ],
+        "Onam": [
+          "997d794a",
+          "f889fa01",
+          "7623bd83"
+        ]
+      }
+    }
+  },
+  "culinaryMap": {
+    "title": "Taste India Through Its States",
+    "subtitle": "Explore regional cuisines visually",
+    "features": {
+      "interactiveMapConcept": "A clickable SVG map of India highlighting states",
+      "stateData": [
+        {
+          "state": "Punjab",
+          "popularDish": "Butter Chicken",
+          "cuisineDescription": "Rich, creamy, and robust flavors featuring dairy and tandoor cooking."
+        },
+        {
+          "state": "Gujarat",
+          "popularDish": "Dhokla",
+          "cuisineDescription": "A beautiful balance of sweet, salty, and spicy vegetarian dishes."
+        },
+        {
+          "state": "Maharashtra",
+          "popularDish": "Vada Pav",
+          "cuisineDescription": "Fiery and flavorful dishes, blending street food with coastal delights."
+        },
+        {
+          "state": "Tamil Nadu",
+          "popularDish": "Dosa",
+          "cuisineDescription": "Rice-based delicacies with aromatic tempering and tamarind."
+        },
+        {
+          "state": "Kerala",
+          "popularDish": "Appam",
+          "cuisineDescription": "Tropical flavors rich in coconut, curry leaves, and seafood."
+        }
+      ]
+    }
+  }
+}

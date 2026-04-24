@@ -1,0 +1,2335 @@
+[
+  {
+    "id": "f33821f1",
+    "title": "Butter Chicken",
+    "state": "Punjab",
+    "region": "North",
+    "cuisineType": "Non-Veg",
+    "festival": [
+      "Baisakhi",
+      "Diwali"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "40 mins",
+    "ingredients": [
+      "Chicken",
+      "Yogurt",
+      "Tomato puree",
+      "Cream",
+      "Butter",
+      "Garam Masala",
+      "Kasuri Methhi"
+    ],
+    "steps": [
+      "Marinate chicken with yogurt and spices.",
+      "Roast or pan-fry chicken.",
+      "Prepare tomato and butter gravy.",
+      "Simmer chicken in gravy and finish with cream."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Butter_Chicken_%26_Butter_Naan_-_Home_-_Chandigarh_-_India_-_0006.jpg/1280px-Butter_Chicken_%26_Butter_Naan_-_Home_-_Chandigarh_-_India_-_0006.jpg",
+    "video": "https://www.youtube.com/watch?v=a03U45jFxOI",
+    "rating": 4.9,
+    "culturalStory": "Originating in the 1950s in Delhi, Butter Chicken was created by mixing leftover tandoori chicken in a tomato gravy, rich in butter and cream."
+  },
+  {
+    "id": "a71ccc4e",
+    "title": "Chole Bhature",
+    "state": "Punjab",
+    "region": "North",
+    "cuisineType": "Veg",
+    "festival": [
+      "Baisakhi",
+      "Diwali"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "45 mins",
+    "ingredients": [
+      "Chickpeas",
+      "Onion",
+      "Tomato",
+      "Chana Masala",
+      "All-purpose flour",
+      "Yogurt",
+      "Baking powder"
+    ],
+    "steps": [
+      "Soak chickpeas overnight.",
+      "Pressure cook with tea bags for dark color.",
+      "Prepare spicy onion-tomato gravy and mix chickpeas.",
+      "Knead flour and fry fluffy bhaturas."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Chole_Bhature_from_Nagpur.JPG/1280px-Chole_Bhature_from_Nagpur.JPG",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "A staple Punjabi breakfast that combines spicy white chickpeas with a fried, leavened flatbread. It represents the robust flavors of North India."
+  },
+  {
+    "id": "662bf167",
+    "title": "Sarson Ka Saag",
+    "state": "Punjab",
+    "region": "North",
+    "cuisineType": "Veg",
+    "festival": [
+      "Baisakhi",
+      "Lohri"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "50 mins",
+    "ingredients": [
+      "Mustard greens",
+      "Spinach",
+      "Garlic",
+      "Ginger",
+      "Green chilies",
+      "Maize flour",
+      "Ghee"
+    ],
+    "steps": [
+      "Wash and chop greens finely.",
+      "Boil and mash them into a coarse paste.",
+      "Temper with garlic, ginger, and ghee.",
+      "Thicken with a bit of maize flour."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Saagroti.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.7,
+    "culturalStory": "A winter staple in Punjab, made from fresh mustard greens and traditionally slow-cooked for hours to develop deep flavors."
+  },
+  {
+    "id": "c804479b",
+    "title": "Makki Ki Roti",
+    "state": "Punjab",
+    "region": "North",
+    "cuisineType": "Veg",
+    "festival": [
+      "Baisakhi",
+      "Lohri"
+    ],
+    "prepTime": "10 mins",
+    "cookTime": "15 mins",
+    "ingredients": [
+      "Maize flour",
+      "Warm water",
+      "Salt",
+      "Carom seeds (Ajwain)"
+    ],
+    "steps": [
+      "Knead maize flour with warm water.",
+      "Pinch small balls and flatten them carefully by hand.",
+      "Cook on a hot tawa until golden spots appear.",
+      "Serve with a generous dollop of butter."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Makki_Di_Roti.JPG/1280px-Makki_Di_Roti.JPG",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.6,
+    "culturalStory": "The quintessential pairing for Sarson ka Saag, this unleavened cornmeal bread honors the rich agricultural heritage of Punjab."
+  },
+  {
+    "id": "3cd6470b",
+    "title": "Amritsari Kulcha",
+    "state": "Punjab",
+    "region": "North",
+    "cuisineType": "Veg",
+    "festival": [
+      "Diwali",
+      "Lohri"
+    ],
+    "prepTime": "25 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "All-purpose flour",
+      "Potatoes",
+      "Onions",
+      "Coriander",
+      "Spices",
+      "Butter"
+    ],
+    "steps": [
+      "Prepare dough and let it rest.",
+      "Make potato stuffing with spices.",
+      "Stuff the dough, roll out lightly, and bake in a tandoor.",
+      "Crush lightly and serve with butter."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Chole_Kulcha_Meal_-_Order_Food_Online_in_Mumbai_%2831013272937%29.jpg/1280px-Chole_Kulcha_Meal_-_Order_Food_Online_in_Mumbai_%2831013272937%29.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "A crispy, layered naan stuffed with spiced potatoes, originating from the holy city of Amritsar."
+  },
+  {
+    "id": "37fe6718",
+    "title": "Paneer Tikka",
+    "state": "Punjab",
+    "region": "North",
+    "cuisineType": "Veg",
+    "festival": [
+      "Diwali",
+      "Navratri"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "Paneer",
+      "Yogurt",
+      "Capsicum",
+      "Onion",
+      "Tikka Masala",
+      "Mustard oil"
+    ],
+    "steps": [
+      "Cut paneer and veggies into cubes.",
+      "Marinate in yogurt and spices for 2 hours.",
+      "Skew onto sticks and grill or roast in a tandoor.",
+      "Serve with mint chutney."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Paneertikkaindia.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.7,
+    "culturalStory": "A popular vegetarian alternative to chicken tikka, loved across India as an appetizer in celebrations."
+  },
+  {
+    "id": "ac9306aa",
+    "title": "Pinni",
+    "state": "Punjab",
+    "region": "North",
+    "cuisineType": "Dessert",
+    "festival": [
+      "Lohri",
+      "Baisakhi",
+      "Diwali"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "30 mins",
+    "ingredients": [
+      "Wheat flour",
+      "Ghee",
+      "Jaggery or Sugar",
+      "Almonds",
+      "Edible gum (Gond)"
+    ],
+    "steps": [
+      "Roast wheat flour in ghee until golden brown.",
+      "Add chopped nuts and edible gum.",
+      "Mix in melted jaggery and bind into round laddus.",
+      "Store and serve as a winter sweet."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/ChineseDishLogo.png",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.5,
+    "culturalStory": "A winter dessert from Punjab, traditionally consumed to provide warmth and strength during the cold months."
+  },
+  {
+    "id": "8c3bdf12",
+    "title": "Khaman Dhokla",
+    "state": "Gujarat",
+    "region": "West",
+    "cuisineType": "Veg",
+    "festival": [
+      "Navratri",
+      "Diwali"
+    ],
+    "prepTime": "10 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "Gram flour (Besan)",
+      "Yogurt",
+      "Lemon juice",
+      "Eno or Baking soda",
+      "Mustard seeds",
+      "Curry leaves"
+    ],
+    "steps": [
+      "Mix besan, yogurt, and water to a smooth batter.",
+      "Add Eno and immediately pour into a greased pan.",
+      "Steam for 15-20 minutes.",
+      "Temper with mustard seeds, curry leaves, and green chilies."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Dhokla_on_Gujrart.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "A soft, spongy, and savory cake made from fermented gram flour batter, ubiquitous in Gujarati households."
+  },
+  {
+    "id": "f8f7ba01",
+    "title": "Thepla",
+    "state": "Gujarat",
+    "region": "West",
+    "cuisineType": "Veg",
+    "festival": [
+      "Navratri"
+    ],
+    "prepTime": "10 mins",
+    "cookTime": "15 mins",
+    "ingredients": [
+      "Whole wheat flour",
+      "Fenugreek leaves (Methi)",
+      "Yogurt",
+      "Spices",
+      "Oil"
+    ],
+    "steps": [
+      "Mix flour, chopped methi, spices, and yogurt.",
+      "Knead into a tight dough.",
+      "Roll into thin discs.",
+      "Cook on a hot tawa with oil until cooked on both sides."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Thepla_main.jpg/1280px-Thepla_main.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.7,
+    "culturalStory": "A popular travel-friendly flatbread from Gujarat, beloved for its long shelf life and flavorful bite."
+  },
+  {
+    "id": "c39d56a1",
+    "title": "Undhiyu",
+    "state": "Gujarat",
+    "region": "West",
+    "cuisineType": "Veg",
+    "festival": [
+      "Makar Sankranti",
+      "Pongal"
+    ],
+    "prepTime": "30 mins",
+    "cookTime": "45 mins",
+    "ingredients": [
+      "Mixed root vegetables",
+      "Eggplant",
+      "Muthiya (Fenugreek dumplings)",
+      "Surti Papdi",
+      "Green garlic"
+    ],
+    "steps": [
+      "Prepare muthiya and set aside.",
+      "Cut root vegetables and eggplant.",
+      "Layer the vegetables and muthiya in an earthen pot with an array of green spices.",
+      "Slow cook until tender."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Undhiyu.jpg/1280px-Undhiyu.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "A traditional Gujarati mixed vegetable dish that is regionally celebrated during the kite festival, cooked upside-down underground historically."
+  },
+  {
+    "id": "3be4783a",
+    "title": "Khandvi",
+    "state": "Gujarat",
+    "region": "West",
+    "cuisineType": "Veg",
+    "festival": [
+      "Diwali"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "15 mins",
+    "ingredients": [
+      "Gram flour",
+      "Buttermilk",
+      "Ginger-green chili paste",
+      "Mustard seeds",
+      "Coconut"
+    ],
+    "steps": [
+      "Mix besan and buttermilk without lumps.",
+      "Cook on low flame until the mixture thickens.",
+      "Spread thinly on flat plates, let cool, and roll into tight cylinders.",
+      "Garnish with tempering, coconut, and coriander."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Khandvi_%2810497367994%29.jpg/1280px-Khandvi_%2810497367994%29.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.6,
+    "culturalStory": " Delicate, tightly-rolled bite-sized snacks made from a smooth batter of gram flour and yogurt."
+  },
+  {
+    "id": "8608e718",
+    "title": "Handvo",
+    "state": "Gujarat",
+    "region": "West",
+    "cuisineType": "Veg",
+    "festival": [
+      "Navratri"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "45 mins",
+    "ingredients": [
+      "Rice and mixed lentils",
+      "Bottle gourd (Lauki)",
+      "Yogurt",
+      "Spices",
+      "Sesame seeds"
+    ],
+    "steps": [
+      "Ferment rice and lentil batter.",
+      "Mix in grated bottle gourd and spices.",
+      "Pour into a pan and temper with sesame seeds.",
+      "Bake or slow-cook until the crust is crisp."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Handavo3.jpg/1280px-Handavo3.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.5,
+    "culturalStory": "A savory vegetable cake made with a fermented batter of rice and lentils, baked to a crispy perfection."
+  },
+  {
+    "id": "a46daee7",
+    "title": "Jalebi",
+    "state": "Gujarat",
+    "region": "West",
+    "cuisineType": "Dessert",
+    "festival": [
+      "Diwali",
+      "Dussehra",
+      "Holi"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "30 mins",
+    "ingredients": [
+      "All-purpose flour",
+      "Yogurt",
+      "Sugar",
+      "Saffron",
+      "Cardamom"
+    ],
+    "steps": [
+      "Ferment flour and yogurt batter overnight.",
+      "Prepare saffron-infused sugar syrup.",
+      "Pipe batter in spirals into hot oil and fry.",
+      "Soak hot spirals in sugar syrup briefly and serve."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Basavanagudi_Kadalekai_Parishe_%282025%29_Bangalore_%2886%29.jpg/1280px-Basavanagudi_Kadalekai_Parishe_%282025%29_Bangalore_%2886%29.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "Often paired with Fafda on Sunday mornings in Gujarat, these sweet, crispy spirals are an iconic Indian dessert."
+  },
+  {
+    "id": "e9f77918",
+    "title": "Fafda",
+    "state": "Gujarat",
+    "region": "West",
+    "cuisineType": "Veg",
+    "festival": [
+      "Dussehra",
+      "Diwali"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "Gram flour",
+      "Carom seeds",
+      "Black pepper",
+      "Oil",
+      "Papad Khar"
+    ],
+    "steps": [
+      "Knead tight dough with all ingredients.",
+      "Roll out into long, thin strips.",
+      "Deep fry in hot oil until crispy.",
+      "Serve hot with fried chilies and papaya chutney."
+    ],
+    "image": "https://images.unsplash.com/photo-1627308595229-7830f5c94291",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.7,
+    "culturalStory": "A popular crispy snack made of besan (gram flour), usually enjoyed on festive mornings like Dussehra alongside sweet Jalebi."
+  },
+  {
+    "id": "d4815ac1",
+    "title": "Vada Pav",
+    "state": "Maharashtra",
+    "region": "West",
+    "cuisineType": "Street Food",
+    "festival": [
+      "Ganesh Chaturthi"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "Potatoes",
+      "Gram flour",
+      "Garlic",
+      "Pav (Bread)",
+      "Chilies",
+      "Mustard seeds"
+    ],
+    "steps": [
+      "Boil and mash potatoes, temper with spices.",
+      "Make potato balls, dip in besan batter, and deep fry.",
+      "Slit pav, apply chutneys, and place vada inside.",
+      "Serve with fried green chili."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Vada_Pav-Indian_street_food.JPG/1280px-Vada_Pav-Indian_street_food.JPG",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "The lifeline of Mumbai, a humble yet mighty street food that unites millions every day with its spicy and carb-heavy goodness."
+  },
+  {
+    "id": "00f9f9ea",
+    "title": "Pav Bhaji",
+    "state": "Maharashtra",
+    "region": "West",
+    "cuisineType": "Street Food",
+    "festival": [
+      "Diwali"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "30 mins",
+    "ingredients": [
+      "Mixed vegetables",
+      "Potatoes",
+      "Tomatoes",
+      "Pav bhaji masala",
+      "Butter",
+      "Pav"
+    ],
+    "steps": [
+      "Boil and mash all vegetables.",
+      "Sauté onions and tomatoes in butter, add mashed veggies and masala.",
+      "Cook well and garnish with coriander and lemon.",
+      "Serve with toasted buttered pav."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Bambayya_Pav_bhaji.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "Invented in the 1850s as a fast lunchtime meal for textile mill workers in Mumbai, now loved nationwide."
+  },
+  {
+    "id": "3f8c1baf",
+    "title": "Puran Poli",
+    "state": "Maharashtra",
+    "region": "West",
+    "cuisineType": "Dessert",
+    "festival": [
+      "Holi",
+      "Gudi Padwa",
+      "Diwali"
+    ],
+    "prepTime": "30 mins",
+    "cookTime": "40 mins",
+    "ingredients": [
+      "Chana dal",
+      "Jaggery",
+      "Wheat flour",
+      "Cardamom",
+      "Nutmeg",
+      "Ghee"
+    ],
+    "steps": [
+      "Boil chana dal and cook with jaggery to make a sweet stuffing (Puran).",
+      "Prepare dough from wheat flour.",
+      "Stuff Puran into the dough and roll flat.",
+      "Roast on tawa with ghee."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Holige1.JPG/1280px-Holige1.JPG",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "A sweet Maharashtrian flatbread made during auspicious occasions, stuffed with a nutritious sweet lentil filling."
+  },
+  {
+    "id": "1d81914a",
+    "title": "Misal Pav",
+    "state": "Maharashtra",
+    "region": "West",
+    "cuisineType": "Veg",
+    "festival": [
+      "Ganesh Chaturthi"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "30 mins",
+    "ingredients": [
+      "Sprouted moth beans (Matki)",
+      "Onion-tomato base",
+      "Godha Masala",
+      "Farsan (Mix savory)",
+      "Pav",
+      "Lemon"
+    ],
+    "steps": [
+      "Prepare a spicy curry (Usal) from sprouted moth beans.",
+      "Top the curry generously with farsan, chopped onions, and lemon juice.",
+      "Serve piping hot alongside fresh Pav.",
+      "Garnish with coriander."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Kolhapuri_Misal_Pav.jpg/1280px-Kolhapuri_Misal_Pav.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.7,
+    "culturalStory": "A famous Maharashtrian dish consisting of spicy curry topped with farsan or sev, known for its fiery spice levels."
+  },
+  {
+    "id": "16d33854",
+    "title": "Modak",
+    "state": "Maharashtra",
+    "region": "West",
+    "cuisineType": "Dessert",
+    "festival": [
+      "Ganesh Chaturthi"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "Rice flour",
+      "Grated coconut",
+      "Jaggery",
+      "Cardamom",
+      "Ghee"
+    ],
+    "steps": [
+      "Cook grated coconut with jaggery to form sweet filling.",
+      "Make a dough with hot water and rice flour.",
+      "Shape dough into cones, fill with coconut mixture, and seal the top.",
+      "Steam the modaks for 10 minutes."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Ukadiche_Modak_%28Rice%29.jpg/1280px-Ukadiche_Modak_%28Rice%29.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "Believed to be the favorite food of Lord Ganesha, these sweet steamed dumplings are the highlight of the Ganesh Chaturthi festival."
+  },
+  {
+    "id": "81c1df2e",
+    "title": "Kanda Poha",
+    "state": "Maharashtra",
+    "region": "West",
+    "cuisineType": "Veg",
+    "festival": [
+      "Gudi Padwa"
+    ],
+    "prepTime": "10 mins",
+    "cookTime": "15 mins",
+    "ingredients": [
+      "Flattened rice (Poha)",
+      "Onions",
+      "Peanuts",
+      "Turmeric",
+      "Curry leaves",
+      "Lemon"
+    ],
+    "steps": [
+      "Wash and drain poha.",
+      "Roast peanuts, then sauté onions, curry leaves, and green chilies.",
+      "Add poha, salt, and turmeric.",
+      "Cook briefly and finish with lemon and coriander."
+    ],
+    "image": "https://images.unsplash.com/photo-1606491956689-2ea866880c84",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.6,
+    "culturalStory": "A lightweight, comforting breakfast staple in Maharashtra made from flattened rice, perfectly balancing sweet, sour, and mildly spicy tones."
+  },
+  {
+    "id": "4e4002d8",
+    "title": "Shrikhand",
+    "state": "Maharashtra",
+    "region": "West",
+    "cuisineType": "Dessert",
+    "festival": [
+      "Gudi Padwa",
+      "Diwali"
+    ],
+    "prepTime": "10 mins",
+    "cookTime": "0 mins",
+    "ingredients": [
+      "Hung curd",
+      "Sugar",
+      "Cardamom",
+      "Saffron",
+      "Nuts"
+    ],
+    "steps": [
+      "Tie curd in a muslin cloth overnight to drain whey.",
+      "Transfer the thick hung curd to a bowl.",
+      "Mix gently with powdered sugar, saffron milk, and cardamom.",
+      "Chill and serve decorated with nuts."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Shrikhand_london_kastoori.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "An ancient dessert with references in historical texts, made by straining yogurt to a creamy consistency, flavored elaborately with saffron."
+  },
+  {
+    "id": "20e573dc",
+    "title": "Idli",
+    "state": "Tamil Nadu",
+    "region": "South",
+    "cuisineType": "Veg",
+    "festival": [
+      "Pongal",
+      "Diwali"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "15 mins",
+    "ingredients": [
+      "Rice",
+      "Urad dal",
+      "Salt",
+      "Water"
+    ],
+    "steps": [
+      "Soak rice and dal separately overnight.",
+      "Grind into a smooth batter and ferment overnight.",
+      "Pour batter into idli molds.",
+      "Steam for 10-12 minutes."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Idli_Sambar.JPG",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "A fermented rice and lentil steamed cake from South India. Highly nutritious, very easily digestible, and globally recognized."
+  },
+  {
+    "id": "8335e763",
+    "title": "Masala Dosa",
+    "state": "Tamil Nadu",
+    "region": "South",
+    "cuisineType": "Veg",
+    "festival": [
+      "Pongal"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "Rice and Urad dal batter",
+      "Potatoes",
+      "Onions",
+      "Mustard seeds",
+      "Turmeric",
+      "Oil or Ghee"
+    ],
+    "steps": [
+      "Spread fermented batter thinly on a hot tawa.",
+      "Cook potato masala separately with onions and turmeric.",
+      "Place the masala inside the cooking dosa.",
+      "Fold and serve hot with chutney and sambar."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Rameshwaram_Cafe_Dosa.jpg/1280px-Rameshwaram_Cafe_Dosa.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "A crispy, golden, fermented crepe originating from Udupi, stuffed with a spiced potato hash."
+  },
+  {
+    "id": "997d794a",
+    "title": "Sambar",
+    "state": "Tamil Nadu",
+    "region": "South",
+    "cuisineType": "Veg",
+    "festival": [
+      "Pongal",
+      "Onam"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "30 mins",
+    "ingredients": [
+      "Toor dal",
+      "Tamarind",
+      "Mixed vegetables",
+      "Sambar powder",
+      "Curry leaves",
+      "Mustard seeds"
+    ],
+    "steps": [
+      "Cook dal until mushy.",
+      "Boil vegetables in tamarind extract with sambar powder.",
+      "Mix dal with vegetables.",
+      "Temper with mustard seeds and curry leaves."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Pumpkin_sambar.JPG/1280px-Pumpkin_sambar.JPG",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "A staple lentil-based vegetable stew, brewed with tamarind broth, defining the soul of South Indian cuisine."
+  },
+  {
+    "id": "a0d1cf30",
+    "title": "Medu Vada",
+    "state": "Tamil Nadu",
+    "region": "South",
+    "cuisineType": "Veg",
+    "festival": [
+      "Pongal",
+      "Diwali"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "Urad dal",
+      "Black pepper",
+      "Cumin",
+      "Onions",
+      "Green chilies",
+      "Oil"
+    ],
+    "steps": [
+      "Soak urad dal and grind into a thick, fluffy batter.",
+      "Add pepper, cumin, and chopped onions.",
+      "Shape like a doughnut with a hole in the center.",
+      "Deep fry until golden and crispy."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Medu_Vada.JPG/1280px-Medu_Vada.JPG",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.7,
+    "culturalStory": "A traditional fritter shaped like a doughnut. The hole in the middle ensures even frying, yielding a crispy exterior and soft core."
+  },
+  {
+    "id": "cf4c4e16",
+    "title": "Chettinad Chicken",
+    "state": "Tamil Nadu",
+    "region": "South",
+    "cuisineType": "Non-Veg",
+    "festival": [
+      "Pongal",
+      "Diwali"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "40 mins",
+    "ingredients": [
+      "Chicken",
+      "Coconut",
+      "Star anise",
+      "Stone flower (Kalpasi)",
+      "Fennel seeds",
+      "Dry red chilies",
+      "Curry leaves"
+    ],
+    "steps": [
+      "Dry roast spices and coconut, then grind to a paste.",
+      "Marinate chicken with turmeric and ginger-garlic.",
+      "Cook chicken in a base of onions and tomatoes.",
+      "Add the ground paste and simmer until tender."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Chettinad_Chicken_Fry-Home-AndhraPradesh-005.jpg/1280px-Chettinad_Chicken_Fry-Home-AndhraPradesh-005.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "Hailing from the Chettinad region, this fiery chicken curry uses fresh roasted spices and kalpasi, showcasing a brilliant depth of flavor."
+  },
+  {
+    "id": "63335d0a",
+    "title": "Ven Pongal",
+    "state": "Tamil Nadu",
+    "region": "South",
+    "cuisineType": "Veg",
+    "festival": [
+      "Pongal"
+    ],
+    "prepTime": "10 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "Rice",
+      "Moong dal",
+      "Ghee",
+      "Cashews",
+      "Black pepper",
+      "Ginger"
+    ],
+    "steps": [
+      "Dry roast moong dal and mix with rice.",
+      "Pressure cook with ample water until mushy.",
+      "Temper heavily with ghee, cashews, pepper, and ginger.",
+      "Mix in the tempering and serve hot."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/3_types_of_lentil.png/1280px-3_types_of_lentil.png",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "A comforting, ghee-laden savory porridge made to celebrate the harvest festival, carrying peppery warmth and nutty cashew crunch."
+  },
+  {
+    "id": "f889fa01",
+    "title": "Rasam",
+    "state": "Tamil Nadu",
+    "region": "South",
+    "cuisineType": "Veg",
+    "festival": [
+      "Pongal",
+      "Onam"
+    ],
+    "prepTime": "10 mins",
+    "cookTime": "15 mins",
+    "ingredients": [
+      "Tomatoes",
+      "Tamarind",
+      "Rasam powder",
+      "Black pepper",
+      "Garlic",
+      "Coriander"
+    ],
+    "steps": [
+      "Extract tamarind juice and boil with crushed tomatoes and rasam powder.",
+      "Add freshly crushed garlic, cumin, and black pepper.",
+      "Simmer briefly (don't overboil).",
+      "Temper with mustard seeds and curry leaves."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rasam.JPG/1280px-Rasam.JPG",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.7,
+    "culturalStory": "A tangy and spicy South Indian soup known for its medicinal benefits, heavily relying on black pepper and tamarind for its signature taste."
+  },
+  {
+    "id": "7623bd83",
+    "title": "Appam",
+    "state": "Kerala",
+    "region": "South",
+    "cuisineType": "Veg",
+    "festival": [
+      "Onam",
+      "Christmas",
+      "Easter"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "Raw rice",
+      "Coconut milk",
+      "Yeast or Toddy",
+      "Sugar",
+      "Salt"
+    ],
+    "steps": [
+      "Soak and grind rice and coconut to a smooth batter.",
+      "Ferment overnight with yeast or toddy.",
+      "Pour a ladle of batter into a curved appachatti and swirl.",
+      "Cover and cook until edges are crisp and center is soft."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Appam_-_%E0%AE%85%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%AE%E0%AF%8D.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "A bowl-shaped thin pancake made from fermented rice batter and coconut milk, a staple in Kerala homes."
+  },
+  {
+    "id": "1079362b",
+    "title": "Kerala Beef Roast",
+    "state": "Kerala",
+    "region": "South",
+    "cuisineType": "Non-Veg",
+    "festival": [
+      "Christmas",
+      "Easter"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "60 mins",
+    "ingredients": [
+      "Beef",
+      "Coconut slices",
+      "Onions",
+      "Curry leaves",
+      "Coriander powder",
+      "Garam Masala",
+      "Coconut oil"
+    ],
+    "steps": [
+      "Pressure cook beef with spices and coconut slices.",
+      "Sauté onions, ginger, garlic, and curry leaves in coconut oil.",
+      "Add the cooked beef and roast slowly.",
+      "Cook until the masala coats the beef richly."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Cheeseburger_%281%29.jpg/1280px-Cheeseburger_%281%29.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "A highly celebrated Syrian Christian delicacy, slow-roasted to a dark, spicy perfection with distinctive coconut slivers."
+  },
+  {
+    "id": "3c2f510e",
+    "title": "Fish Moolie",
+    "state": "Kerala",
+    "region": "South",
+    "cuisineType": "Non-Veg",
+    "festival": [
+      "Onam",
+      "Christmas"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "30 mins",
+    "ingredients": [
+      "Seer fish or Pomfret",
+      "Coconut milk",
+      "Turmeric",
+      "Green chilies",
+      "Tomatoes",
+      "Coconut oil"
+    ],
+    "steps": [
+      "Lightly fry marinated fish pieces.",
+      "Prepare a mild gravy with onions, ginger, and thin coconut milk.",
+      "Gently slide in the fried fish and simmer.",
+      "Finish with thick coconut milk and tomatoes."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Fish_Moilee_Kerala_Style_%28aka_KeralaFish_Molly%29.JPG/1280px-Fish_Moilee_Kerala_Style_%28aka_KeralaFish_Molly%29.JPG",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.7,
+    "culturalStory": "A mild, yellow fish stew cooked in coconut milk, bearing Portuguese influences and representing Kerala’s coastal bounty."
+  },
+  {
+    "id": "3dd11bb5",
+    "title": "Palada Payasam",
+    "state": "Kerala",
+    "region": "South",
+    "cuisineType": "Dessert",
+    "festival": [
+      "Onam",
+      "Vishu"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "45 mins",
+    "ingredients": [
+      "Rice ada (flakes)",
+      "Milk",
+      "Sugar",
+      "Cardamom",
+      "Cashews"
+    ],
+    "steps": [
+      "Boil milk until it reduces to a pinkish consistency.",
+      "Wash and cook the rice ada.",
+      "Add sugar and ada to the reduced milk.",
+      "Garnish subtly with cardamom and nuts."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Sadhya_DSW.jpg/1280px-Sadhya_DSW.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "The crown jewel of the Kerala Sadya, this pink-hued milk pudding is made by tirelessly slow-boiling milk and rice flakes."
+  },
+  {
+    "id": "96cf1696",
+    "title": "Puttu",
+    "state": "Kerala",
+    "region": "South",
+    "cuisineType": "Veg",
+    "festival": [
+      "Onam",
+      "Vishu"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "15 mins",
+    "ingredients": [
+      "Rice flour",
+      "Grated coconut",
+      "Salt",
+      "Water"
+    ],
+    "steps": [
+      "Mix rice flour with salt and just enough water to make it crumbly.",
+      "Layer the flour and grated coconut in a cylindrical puttu maker.",
+      "Steam for 10 minutes.",
+      "Serve hot with bananas or Kadala curry."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Puttu_%28Rice_Flour_steamed_cake%29.jpg/1280px-Puttu_%28Rice_Flour_steamed_cake%29.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.7,
+    "culturalStory": "A beloved Kerala breakfast, visually striking as steamed cylinders of ground rice layered with fresh coconut."
+  },
+  {
+    "id": "96a7a7bc",
+    "title": "Kadala Curry",
+    "state": "Kerala",
+    "region": "South",
+    "cuisineType": "Veg",
+    "festival": [
+      "Onam"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "40 mins",
+    "ingredients": [
+      "Black chickpeas",
+      "Roasted coconut paste",
+      "Onions",
+      "Coriander powder",
+      "Mustard seeds"
+    ],
+    "steps": [
+      "Soak and pressure cook black chickpeas.",
+      "Roast grated coconut with spices until dark brown and grind.",
+      "Cook onions and tomatoes, add the coconut paste.",
+      "Add cooked chickpeas and simmer."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Medu_Vadas.JPG/1280px-Medu_Vadas.JPG",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "The quintessential companion to Puttu, this robust black chickpea curry gets its deep flavor from heavily roasted coconut."
+  },
+  {
+    "id": "000cbc3e",
+    "title": "Karimeen Pollichathu",
+    "state": "Kerala",
+    "region": "South",
+    "cuisineType": "Non-Veg",
+    "festival": [
+      "Onam",
+      "Christmas"
+    ],
+    "prepTime": "25 mins",
+    "cookTime": "25 mins",
+    "ingredients": [
+      "Pearl spot fish",
+      "Spicy marinade",
+      "Onions",
+      "Tomatoes",
+      "Banana leaves",
+      "Coconut oil"
+    ],
+    "steps": [
+      "Marinate and shallow fry the fish.",
+      "Prepare a thick masala using onions, tomatoes, and spices.",
+      "Coat the fish in masala, wrap entirely in banana leaves.",
+      "Cook the wrapped fish on a tawa or pan."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Etroplus_suratensis.jpg/1280px-Etroplus_suratensis.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": " Kerala’s backwater specialty where Pearl Spot fish is marinated, wrapped in banana leaves, and pan-roasted, trapping immense flavors."
+  },
+  {
+    "id": "dbfa372d",
+    "title": "Dal Bati Churma",
+    "state": "Rajasthan",
+    "region": "West",
+    "cuisineType": "Veg",
+    "festival": [
+      "Diwali",
+      "Holi",
+      "Teej"
+    ],
+    "prepTime": "30 mins",
+    "cookTime": "60 mins",
+    "ingredients": [
+      "Mixed lentils",
+      "Wheat flour",
+      "Ghee",
+      "Jaggery or Sugar",
+      "Spices"
+    ],
+    "steps": [
+      "Prepare a spicy mixed lentil dal.",
+      "Knead tough dough, form round batis, and bake over charcoal or an oven.",
+      "Submerge hot batis in melted ghee.",
+      "Crush some batis, mix with ghee and sugar to make sweet Churma."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/DalBati.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "The signature dish of Rajasthan, a survival food turned royal delicacy featuring hard baked bread, spicy lentils, and a sweet crumbled mix."
+  },
+  {
+    "id": "687dd8c2",
+    "title": "Laal Maas",
+    "state": "Rajasthan",
+    "region": "West",
+    "cuisineType": "Non-Veg",
+    "festival": [
+      "Diwali",
+      "Holi"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "90 mins",
+    "ingredients": [
+      "Mutton",
+      "Mathania red chilies",
+      "Yogurt",
+      "Garlic",
+      "Ghee",
+      "Mustard oil"
+    ],
+    "steps": [
+      "Soak and grind dried Mathania chilies into a paste.",
+      "Marinate mutton in yogurt and garlic.",
+      "Cook mutton in ghee with the chili paste slowly.",
+      "Use the dhungar method (smoking with charcoal) before serving."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Laal-Maans.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "A fiery Rajputana meat curry known for its vivid red color and intense heat, derived purely from special Mathania chilies."
+  },
+  {
+    "id": "1ef6104e",
+    "title": "Gatte Ki Sabzi",
+    "state": "Rajasthan",
+    "region": "West",
+    "cuisineType": "Veg",
+    "festival": [
+      "Holi",
+      "Diwali"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "30 mins",
+    "ingredients": [
+      "Gram flour",
+      "Yogurt",
+      "Fennel seeds",
+      "Coriander",
+      "Ghee"
+    ],
+    "steps": [
+      "Make tight dough from besan and spices.",
+      "Boil the dough rolls in water and slice them into discs (Gatte).",
+      "Prepare a yogurt-based tang curry.",
+      "Simmer the gatte in the curry."
+    ],
+    "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.7,
+    "culturalStory": "Born out of the arid climate where fresh vegetables were scarce, these spiced gram flour dumplings are cooked in a tangy yogurt gravy."
+  },
+  {
+    "id": "2e750e44",
+    "title": "Pyaaz Kachori",
+    "state": "Rajasthan",
+    "region": "West",
+    "cuisineType": "Street Food",
+    "festival": [
+      "Holi",
+      "Diwali"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "30 mins",
+    "ingredients": [
+      "All-purpose flour",
+      "Onions",
+      "Potatoes",
+      "Fennel seeds",
+      "Coriander seeds",
+      "Oil"
+    ],
+    "steps": [
+      "Prepare a spicy filling of sautéed onions, mashed potatoes, and crushed seeds.",
+      "Make dough from maida and rest.",
+      "Stuff the filling into dough discs.",
+      "Deep fry on very low heat until critically flaky and golden."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Rajasthani_Raj_Kachori.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "Originating in Jodhpur, this deeply fried, extremely flaky pastry stuffed with an irresistible spicy onion mixture is a breakfast favorite."
+  },
+  {
+    "id": "892eceb5",
+    "title": "Mirchi Bada",
+    "state": "Rajasthan",
+    "region": "West",
+    "cuisineType": "Street Food",
+    "festival": [
+      "Holi"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "Large Green Chilies",
+      "Boiled Potatoes",
+      "Gram flour",
+      "Spices",
+      "Oil"
+    ],
+    "steps": [
+      "Slit large green chilies and descord them.",
+      "Stuff them with spicy mashed potatoes.",
+      "Dip in a thick gram flour batter.",
+      "Deep fry until golden brown."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Mirchi_Bada_from_Jodhpur_1.jpg/1280px-Mirchi_Bada_from_Jodhpur_1.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.6,
+    "culturalStory": "A monsoon and festive snack, featuring large, mildly spicy chilies encased in potato mash and golden fried batter."
+  },
+  {
+    "id": "d475cb11",
+    "title": "Ghevar",
+    "state": "Rajasthan",
+    "region": "West",
+    "cuisineType": "Dessert",
+    "festival": [
+      "Teej",
+      "Raksha Bandhan"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "40 mins",
+    "ingredients": [
+      "All-purpose flour",
+      "Ghee",
+      "Ice water or milk",
+      "Sugar syrup",
+      "Rabri"
+    ],
+    "steps": [
+      "Whisk ghee and ice aggressively until creamy.",
+      "Add cold water and flour to form a running batter.",
+      "Pour batter continuously in a thin stream into hot ghee.",
+      "Soak the honeycomb structure in sugar syrup and top with Rabri."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Ghevar_with_Malai_Topping.jpg/1280px-Ghevar_with_Malai_Topping.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": " A spectacular disc-shaped sweet with a honeycomb texture, defining the monsoon festival of Teej in Rajasthan."
+  },
+  {
+    "id": "73cb2309",
+    "title": "Churma Ladoo",
+    "state": "Rajasthan",
+    "region": "West",
+    "cuisineType": "Dessert",
+    "festival": [
+      "Ganesh Chaturthi",
+      "Diwali"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "30 mins",
+    "ingredients": [
+      "Coarse Wheat flour",
+      "Ghee",
+      "Jaggery",
+      "Cardamom",
+      "Poppy seeds"
+    ],
+    "steps": [
+      "Fry stiff wheat flour dough balls in ghee.",
+      "Crush them thoroughly into a fine powder.",
+      "Mix with warm melted jaggery and cardamom.",
+      "Shape into round laddoos and coat with poppy seeds."
+    ],
+    "image": "https://images.unsplash.com/photo-1615486171448-4fd677bd1bd5",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.7,
+    "culturalStory": "The sweeter half of Dal Bati, shaped into rich, ghee-soaked laddoos explicitly crafted for grand celebrations."
+  },
+  {
+    "id": "588e5496",
+    "title": "Kosha Mangsho",
+    "state": "Bengal",
+    "region": "East",
+    "cuisineType": "Non-Veg",
+    "festival": [
+      "Durga Puja",
+      "Kali Puja"
+    ],
+    "prepTime": "30 mins",
+    "cookTime": "90 mins",
+    "ingredients": [
+      "Mutton",
+      "Mustard oil",
+      "Onions",
+      "Yogurt",
+      "Ginger-garlic",
+      "Whole spices"
+    ],
+    "steps": [
+      "Marinate mutton with yogurt and spices overnight.",
+      "Slow-cook (Bhuna) the meat and onions in mustard oil on very low heat.",
+      "Continuously stir until the gravy turns dark rich brown.",
+      "Serve with Luchi or Mishti Pulao."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Bengali_Mutton_Curry.JPG/1280px-Bengali_Mutton_Curry.JPG",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "A Sunday ritual in Bengali households, this incredibly rich, spicy, and dark mutton curry demands patience and slow roasting."
+  },
+  {
+    "id": "020264f1",
+    "title": "Macher Jhol",
+    "state": "Bengal",
+    "region": "East",
+    "cuisineType": "Non-Veg",
+    "festival": [
+      "Durga Puja",
+      "Pohela Boishakh"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "25 mins",
+    "ingredients": [
+      "Rohu or Katla Fish",
+      "Potatoes",
+      "Mustard oil",
+      "Nigella seeds (Kalonji)",
+      "Turmeric",
+      "Green chilies"
+    ],
+    "steps": [
+      "Smear fish pieces with turmeric and salt, then shallow fry.",
+      "Temper mustard oil with nigella seeds.",
+      "Cook potatoes and add water to form a light broth.",
+      "Add the fried fish and simmer."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Alu_ar_dhonepata_diye_Boyal_machher_jhol.jpg/1280px-Alu_ar_dhonepata_diye_Boyal_machher_jhol.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "The daily cornerstone of a Bengali diet—a comforting, light, and nutritious fish stew paired perfectly with white rice."
+  },
+  {
+    "id": "9f4e3a4b",
+    "title": "Rasgulla",
+    "state": "Bengal",
+    "region": "East",
+    "cuisineType": "Dessert",
+    "festival": [
+      "Durga Puja",
+      "Diwali"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "30 mins",
+    "ingredients": [
+      "Cow's milk",
+      "Lemon juice",
+      "Sugar",
+      "Water",
+      "Rose water"
+    ],
+    "steps": [
+      "Curdle warm milk to obtain fresh chenna.",
+      "Knead chenna thoroughly until it releases fat.",
+      "Roll into smooth, crack-free balls.",
+      "Boil the balls in light sugar syrup until they double in size."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Rasgulla.jpg/1280px-Rasgulla.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "Invented in the 19th century, these spongy cheese spheres soaked in sweet syrup are the most globally recognized Bengali sweet."
+  },
+  {
+    "id": "a0b5aab0",
+    "title": "Mishti Doi",
+    "state": "Bengal",
+    "region": "East",
+    "cuisineType": "Dessert",
+    "festival": [
+      "Durga Puja",
+      "Pohela Boishakh"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "Active: 20, Ferment: 12 hrs mins",
+    "ingredients": [
+      "Full cream milk",
+      "Sugar",
+      "Jaggery (Nolen Gur)",
+      "Yogurt culture"
+    ],
+    "steps": [
+      "Boil and reduce milk to thick consistency.",
+      "Caramelize sugar and add it to the milk.",
+      "Cool down slightly, add yogurt culture.",
+      "Set it in earthen pots overnight for distinct earthy flavor."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Mishti_Doi.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "A classical Bengali dessert formulated by caramelizing sugar and fermenting milk in unglazed clay pots."
+  },
+  {
+    "id": "5238972f",
+    "title": "Sandesh",
+    "state": "Bengal",
+    "region": "East",
+    "cuisineType": "Dessert",
+    "festival": [
+      "Durga Puja"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "15 mins",
+    "ingredients": [
+      "Fresh paneer (Chenna)",
+      "Fine sugar or Nolen Gur",
+      "Cardamom",
+      "Pistachios"
+    ],
+    "steps": [
+      "Extract fresh, soft chenna from milk.",
+      "Knead chenna and sugar lightly.",
+      "Cook on very low heat until the mixture leaves the sides of the pan.",
+      "Cool, shape using wooden molds, and garnish."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Bengali_Sandesh_-_1.jpg/1280px-Bengali_Sandesh_-_1.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "The sophisticated cousin of Rasgulla, an un-syruped delicate sweet showcasing the purity of fresh cottage cheese."
+  },
+  {
+    "id": "fff13b07",
+    "title": "Luchi",
+    "state": "Bengal",
+    "region": "East",
+    "cuisineType": "Veg",
+    "festival": [
+      "Durga Puja",
+      "Kali Puja"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "15 mins",
+    "ingredients": [
+      "All-purpose flour (Maida)",
+      "Ghee",
+      "Warm water",
+      "Oil"
+    ],
+    "steps": [
+      "Knead a moderately soft dough of maida, ghee, and water.",
+      "Divide into small balls.",
+      "Roll them out into flat circles.",
+      "Deep fry until brilliantly puffed and stark white."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Puri_-_Digha_-_East_Midnapore_-_2015-05-03_9778.JPG/1280px-Puri_-_Digha_-_East_Midnapore_-_2015-05-03_9778.JPG",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "Pristine white, deep-fried puffed bread that acts as the ultimate vessel for Kosha Mangsho or Alur Dom."
+  },
+  {
+    "id": "eb104007",
+    "title": "Alur Dom",
+    "state": "Bengal",
+    "region": "East",
+    "cuisineType": "Veg",
+    "festival": [
+      "Durga Puja"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "25 mins",
+    "ingredients": [
+      "Baby potatoes",
+      "Tomatoes",
+      "Ginger paste",
+      "Mustard oil",
+      "Garam Masala",
+      "Coriander"
+    ],
+    "steps": [
+      "Boil and peel baby potatoes, fry until golden.",
+      "Sauté ginger, tomatoes, and spices in mustard oil.",
+      "Toss the potatoes into the rich gravy.",
+      "Simmer until the gravy coats the potatoes thoroughly."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/India_DSC00921_%2816515522567%29.jpg/1280px-India_DSC00921_%2816515522567%29.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.7,
+    "culturalStory": "A semi-dry, luscious potato curry seasoned deeply with aromatic spices, primarily cooked to accompany fresh hot Luchi."
+  },
+  {
+    "id": "e6f61650",
+    "title": "Hyderabadi Biryani",
+    "state": "Telangana",
+    "region": "South",
+    "cuisineType": "Non-Veg",
+    "festival": [
+      "Eid",
+      "Diwali"
+    ],
+    "prepTime": "30 mins",
+    "cookTime": "60 mins",
+    "ingredients": [
+      "Basmati Rice",
+      "Mutton or Chicken",
+      "Yogurt",
+      "Fried Onions",
+      "Saffron",
+      "Mint",
+      "Whole Spices"
+    ],
+    "steps": [
+      "Marinate meat with yogurt, raw papaya, and spices overnight.",
+      "Half-cook fragrant basmati rice with whole spices.",
+      "Layer raw meat and rice in a heavy-bottomed pot.",
+      "Seal with dough and slow cook on Dum for an hour."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Hyderabadi_Chicken_Biryani.jpg/1280px-Hyderabadi_Chicken_Biryani.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "A globally acclaimed culinary masterpiece of the Nizams, renowned for its 'Dum' cooking method that locks in exquisite aromas."
+  },
+  {
+    "id": "014eb548",
+    "title": "Haleem",
+    "state": "Telangana",
+    "region": "South",
+    "cuisineType": "Non-Veg",
+    "festival": [
+      "Eid"
+    ],
+    "prepTime": "60 mins",
+    "cookTime": "12 hours mins",
+    "ingredients": [
+      "Mutton",
+      "Broken wheat",
+      "Lentils",
+      "Ghee",
+      "Rose petals",
+      "Fried onions"
+    ],
+    "steps": [
+      "Soak wheat and lentils overnight.",
+      "Boil meat until completely tender.",
+      "Pound meat and wheat together continuously for hours in massive cauldrons.",
+      "Top with ghee, lime, and fried onions."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Hyderabadi_Mutton_Haleem.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "A highly nutritious, porridge-like delicacy prepared uniquely during Ramadan by pounding meat and wheat together over wood fires."
+  },
+  {
+    "id": "082ab30a",
+    "title": "Mirchi Ka Salan",
+    "state": "Telangana",
+    "region": "South",
+    "cuisineType": "Veg",
+    "festival": [
+      "Eid",
+      "Diwali"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "30 mins",
+    "ingredients": [
+      "Bhavnagri green chilies",
+      "Peanuts",
+      "Sesame seeds",
+      "Dry coconut",
+      "Tamarind",
+      "Mustard seeds"
+    ],
+    "steps": [
+      "Dry roast peanuts, sesame, and coconut, and make a fine paste.",
+      "Shallow fry the large slit green chilies.",
+      "Cook the paste in tamarind extract and spices to form a gravy.",
+      "Add the fried chilies and simmer."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Hyderabadi_Chicken_Biryani.jpg/1280px-Hyderabadi_Chicken_Biryani.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": " An essential nutty and tangy accompaniment to Hyderabadi Biryani, cutting through the richness with bold flavors."
+  },
+  {
+    "id": "8d8a3c28",
+    "title": "Gongura Pachadi",
+    "state": "Andhra Pradesh",
+    "region": "South",
+    "cuisineType": "Veg",
+    "festival": [
+      "Pongal"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "Sorrel leaves (Gongura)",
+      "Dry red chilies",
+      "Garlic",
+      "Coriander seeds",
+      "Oil"
+    ],
+    "steps": [
+      "Pluck, wash, and dry the sorrel leaves.",
+      "Sauté leaves in oil until wilted.",
+      "Roast chilies, coriander, and garlic.",
+      "Grind together into a coarse, tangy chutney."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Vegetarian_Andhra_Meal.jpg/1280px-Vegetarian_Andhra_Meal.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "The pride of Andhra cuisine, this fiercely tangy and spicy chutney made from red sorrel leaves defines the state’s palate."
+  },
+  {
+    "id": "627d51f4",
+    "title": "Pesarattu",
+    "state": "Andhra Pradesh",
+    "region": "South",
+    "cuisineType": "Veg",
+    "festival": [
+      "Pongal",
+      "Sankranti"
+    ],
+    "prepTime": "10 mins",
+    "cookTime": "15 mins",
+    "ingredients": [
+      "Whole green gram",
+      "Ginger",
+      "Green chilies",
+      "Cumin seeds",
+      "Onions"
+    ],
+    "steps": [
+      "Soak green gram completely overnight.",
+      "Grind to a coarse batter with ginger and chilies.",
+      "Spread on a hot pan like a dosa.",
+      "Sprinkle finely chopped onions and cook until crisp."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Pesarattu.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.7,
+    "culturalStory": "A power-packed green moong dal crepe from Andhra Pradesh, typically eaten for breakfast and loaded with protein."
+  },
+  {
+    "id": "9e4d693b",
+    "title": "Momos",
+    "state": "Sikkim",
+    "region": "Northeast",
+    "cuisineType": "Non-Veg",
+    "festival": [
+      "Durga Puja",
+      "Losar"
+    ],
+    "prepTime": "30 mins",
+    "cookTime": "15 mins",
+    "ingredients": [
+      "All-purpose flour",
+      "Minced Chicken",
+      "Cabbage",
+      "Onion",
+      "Soy sauce",
+      "Garlic"
+    ],
+    "steps": [
+      "Knead dough and rest.",
+      "Mix the minced meat and vegetables with seasoning.",
+      "Roll the dough thin, add filling, and pleat neatly.",
+      "Steam in a bamboo or metal steamer."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Momo_nepal.jpg/1280px-Momo_nepal.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "Translucent steamed dumplings that migrated across the Himalayas to become one of India’s most beloved street foods."
+  },
+  {
+    "id": "d1c1950e",
+    "title": "Thukpa",
+    "state": "Arunachal Pradesh",
+    "region": "Northeast",
+    "cuisineType": "Non-Veg",
+    "festival": [
+      "Losar"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "25 mins",
+    "ingredients": [
+      "Noodles",
+      "Chicken broth",
+      "Shredded chicken",
+      "Carrots",
+      "Cabbage",
+      "Garlic",
+      "Chili paste"
+    ],
+    "steps": [
+      "Boil a deeply flavorful chicken and garlic broth.",
+      "Cook vegetables and meat gently in the broth.",
+      "Boil noodles separately.",
+      "Assemble noodles in a bowl and pour the piping hot broth over them."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Thukpa%2C_Tibetan_noodle_in_Osaka%2C_Japan.jpg/1280px-Thukpa%2C_Tibetan_noodle_in_Osaka%2C_Japan.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.7,
+    "culturalStory": "A comforting, piping hot Tibetan noodle soup perfectly suited to the chilly altitudes of Northeast India."
+  },
+  {
+    "id": "5c12a2a3",
+    "title": "Smoked Pork with Bamboo Shoot",
+    "state": "Nagaland",
+    "region": "Northeast",
+    "cuisineType": "Non-Veg",
+    "festival": [
+      "Hornbill Festival"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "45 mins",
+    "ingredients": [
+      "Smoked Pork",
+      "Fermented Bamboo Shoot",
+      "Bhut Jolokia (Ghost Pepper)",
+      "Garlic",
+      "Salt"
+    ],
+    "steps": [
+      "Cut smoked pork into bite-sized chunks.",
+      "Boil pork to soften it.",
+      "Add fermented bamboo shoot and fiercely spicy ghost peppers.",
+      "Simmer until flavors merge profoundly."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/O_Piornedo%2C_Don%C3%ADs%2C_Cervantes_10.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "An unabashedly bold Naga delicacy exploring the funky depth of fermented bamboo shoots and the extreme heat of the ghost pepper."
+  },
+  {
+    "id": "aecb336d",
+    "title": "Samosa",
+    "state": "Uttar Pradesh",
+    "region": "North",
+    "cuisineType": "Street Food",
+    "festival": [
+      "Diwali",
+      "Holi"
+    ],
+    "prepTime": "30 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "All-purpose flour",
+      "Potatoes",
+      "Peas",
+      "Cumin",
+      "Garam masala",
+      "Carom seeds"
+    ],
+    "steps": [
+      "Prepare stiff dough with carom seeds and oil.",
+      "Sauté mashed potatoes, peas, and spices.",
+      "Roll dough into cones, stuff with filling, and seal.",
+      "Deep fry steadily on very low heat."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Samosa-and-Chatni.jpg/1280px-Samosa-and-Chatni.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "The ultimate Indian tea-time companion, arguably originating in the Middle East but perfected on the streets of North India."
+  },
+  {
+    "id": "4c70f68b",
+    "title": "Gulab Jamun",
+    "state": "Uttar Pradesh",
+    "region": "North",
+    "cuisineType": "Dessert",
+    "festival": [
+      "Diwali",
+      "Eid",
+      "Holi"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "Khoya (Milk solids)",
+      "All-purpose flour",
+      "Sugar",
+      "Rose water",
+      "Cardamom",
+      "Ghee"
+    ],
+    "steps": [
+      "Knead khoya and minimal flour into a smooth dough.",
+      "Roll into perfectly smooth tiny balls.",
+      "Deep fry in ghee on low heat until dark brown.",
+      "Submerge in warm rose-scented sugar syrup."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Bowl_of_Gulab_Jamuns.jpg/1280px-Bowl_of_Gulab_Jamuns.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "Meaning 'rose water' and 'plum', these deep-fried milk solids soaked in syrup are an obligatory presence in any Indian festivity."
+  },
+  {
+    "id": "7c594971",
+    "title": "Papdi Chaat",
+    "state": "Delhi",
+    "region": "North",
+    "cuisineType": "Street Food",
+    "festival": [
+      "Holi",
+      "Diwali"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "10 mins",
+    "ingredients": [
+      "Crispy Papdi",
+      "Boiled potatoes",
+      "Yogurt",
+      "Tamarind chutney",
+      "Mint chutney",
+      "Sev",
+      "Chaat masala"
+    ],
+    "steps": [
+      "Arrange crisp papdis on a plate.",
+      "Top with boiled potatoes and chickpeas.",
+      "Drown generously in sweetened yogurt and chutneys.",
+      "Sprinkle chaat masala, pomegranate, and sev."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Papri_Pakori_Chat.JPG/1280px-Papri_Pakori_Chat.JPG",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "A magnificent explosion of textures and flavors showcasing the soul of street food civilization in Old Delhi."
+  },
+  {
+    "id": "696faf2f",
+    "title": "Panipuri",
+    "state": "Bihar",
+    "region": "East",
+    "cuisineType": "Street Food",
+    "festival": [
+      "Holi",
+      "Diwali"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "15 mins",
+    "ingredients": [
+      "Semolina puris",
+      "Spicy mint-coriander water",
+      "Tamarind water",
+      "Boiled potatoes",
+      "Chickpeas"
+    ],
+    "steps": [
+      "Prepare the vibrant green spicy water and sweet brown tamarind water.",
+      "Mix potatoes with spices and chickpeas.",
+      "Crack open a puffed puri.",
+      "Stuff with potatoes, dunk into waters, and eat entirely in one bite."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Pani_Puri1.JPG/1280px-Pani_Puri1.JPG",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 5,
+    "culturalStory": "The undisputed king of Indian street food, an interactive culinary theatre testing your spice tolerance and speed."
+  },
+  {
+    "id": "43920573",
+    "title": "Chicken Tikka Masala",
+    "state": "Delhi",
+    "region": "North",
+    "cuisineType": "Non-Veg",
+    "festival": [
+      "Eid",
+      "Diwali"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "30 mins",
+    "ingredients": [
+      "Chicken tikka",
+      "Onion",
+      "Tomato puree",
+      "Cream",
+      "Ginger-garlic",
+      "Spices"
+    ],
+    "steps": [
+      "Grill marinated chicken chunks (Tikka).",
+      "Prepare a robust spiced onion and tomato gravy.",
+      "Add the grilled chicken to the gravy.",
+      "Finish with cream and fresh coriander."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Chicken_tikka_masala_%28cropped%29.jpg/1280px-Chicken_tikka_masala_%28cropped%29.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "While widely claimed by the UK, its roots remain heavily tethered to North Indian tandoori tradition—a creamy, spicy delight."
+  },
+  {
+    "id": "504c123d",
+    "title": "Palak Paneer",
+    "state": "Punjab",
+    "region": "North",
+    "cuisineType": "Veg",
+    "festival": [
+      "Diwali",
+      "Lohri"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "Spinach",
+      "Paneer",
+      "Garlic",
+      "Onion",
+      "Green chilies",
+      "Cream"
+    ],
+    "steps": [
+      "Blanch spinach leaves and purée immediately to retain green color.",
+      "Sauté garlic and onions.",
+      "Cook the puree briefly and add spices.",
+      "Toss in fresh paneer cubes and finish with cream."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Palakpaneer_Rayagada_Odisha_0009.jpg/1280px-Palakpaneer_Rayagada_Odisha_0009.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.8,
+    "culturalStory": "A visually striking emerald green gravy where lush spinach puree harmonizes seamlessly with soft cottage cheese."
+  },
+  {
+    "id": "fa8ad5a9",
+    "title": "Aloo Gobi",
+    "state": "Punjab",
+    "region": "North",
+    "cuisineType": "Veg",
+    "festival": [
+      "Diwali",
+      "Lohri"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "25 mins",
+    "ingredients": [
+      "Potatoes",
+      "Cauliflower",
+      "Turmeric",
+      "Cumin",
+      "Ginger",
+      "Tomatoes"
+    ],
+    "steps": [
+      "Chop potatoes and cauliflower into florets.",
+      "Sauté with ginger, green chilies, and cumin.",
+      "Cover and cook on low heat until tender.",
+      "Sprinkle garam masala and fresh coriander."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Aloo_Ghobi.jpg/1280px-Aloo_Ghobi.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.7,
+    "culturalStory": "A dry, comforting vegetable stir-fry that echoes the essence of a heartwarming everyday Indian family meal."
+  },
+  {
+    "id": "28d60345",
+    "title": "Tandoori Chicken",
+    "state": "Punjab",
+    "region": "North",
+    "cuisineType": "Non-Veg",
+    "festival": [
+      "Eid",
+      "Diwali"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "40 mins",
+    "ingredients": [
+      "Whole chicken parts",
+      "Yogurt",
+      "Kashmiri red chili",
+      "Lemon",
+      "Ginger-garlic",
+      "Mustard oil"
+    ],
+    "steps": [
+      "Make deep incisions in the chicken.",
+      "Double marinate with lemon juice, then spiced yogurt.",
+      "Roast inside a cylindrical clay oven (Tandoor) at extreme heat.",
+      "Baste with butter and serve with mint chutney."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Chickentandoori.jpg",
+    "video": "https://www.youtube.com/watch?v=12345678",
+    "rating": 4.9,
+    "culturalStory": "Smoky, charred, and tender, this dish put Indian cuisine on the global map through its distinct clay oven cooking technique."
+  },
+  {
+    "id": "2a89b565",
+    "title": "Malai Kofta",
+    "state": "Uttar Pradesh",
+    "region": "North",
+    "cuisineType": "Veg",
+    "festival": [
+      "Diwali",
+      "Holi"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "30 mins",
+    "ingredients": [
+      "Paneer",
+      "Potatoes",
+      "Cream",
+      "Cashews"
+    ],
+    "steps": [
+      "Make paneer balls.",
+      "Fry.",
+      "Make cashew gravy",
+      "Simmer"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Koofteh_tabrizi.jpg/1280px-Koofteh_tabrizi.jpg",
+    "video": "https://www.youtube.com/watch?v=123456",
+    "rating": 4.8,
+    "culturalStory": "Rich Mughal-inspired gravy."
+  },
+  {
+    "id": "71a1f9b3",
+    "title": "Naan",
+    "state": "Punjab",
+    "region": "North",
+    "cuisineType": "Veg",
+    "festival": [
+      "Diwali",
+      "Baisakhi"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "10 mins",
+    "ingredients": [
+      "Maida",
+      "Yeast",
+      "Butter"
+    ],
+    "steps": [
+      "Knead.",
+      "Rest.",
+      "Roll.",
+      "Bake on tawa."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Annapurna_Naan.jpg/1280px-Annapurna_Naan.jpg",
+    "video": "https://www.youtube.com/watch?v=123456",
+    "rating": 4.8,
+    "culturalStory": "Classic bread."
+  },
+  {
+    "id": "3a90a88b",
+    "title": "Rogan Josh",
+    "state": "Kashmir",
+    "region": "North",
+    "cuisineType": "Non-Veg",
+    "festival": [
+      "Eid"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "60 mins",
+    "ingredients": [
+      "Mutton",
+      "Fennel",
+      "Dry ginger",
+      "Kashmiri chili"
+    ],
+    "steps": [
+      "Sauté meat.",
+      "Add spice powders.",
+      "Slow cook."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Rogan_Josh_Kashmiri.jpg/1280px-Rogan_Josh_Kashmiri.jpg",
+    "video": "https://www.youtube.com/watch?v=123456",
+    "rating": 4.9,
+    "culturalStory": "Kashmiri classic."
+  },
+  {
+    "id": "e3555780",
+    "title": "Gajar Ka Halwa",
+    "state": "Punjab",
+    "region": "North",
+    "cuisineType": "Dessert",
+    "festival": [
+      "Diwali",
+      "Lohri"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "40 mins",
+    "ingredients": [
+      "Carrots",
+      "Milk",
+      "Sugar",
+      "Ghee"
+    ],
+    "steps": [
+      "Grate carrots.",
+      "Cook in milk.",
+      "Fry in ghee."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cuisine_%28268%29_44.jpg",
+    "video": "https://www.youtube.com/watch?v=123456",
+    "rating": 4.9,
+    "culturalStory": "Winter dessert."
+  },
+  {
+    "id": "0646b342",
+    "title": "Bisi Bele Bath",
+    "state": "Karnataka",
+    "region": "South",
+    "cuisineType": "Veg",
+    "festival": [
+      "Pongal",
+      "Dussehra"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "30 mins",
+    "ingredients": [
+      "Rice",
+      "Toor dal",
+      "Vegetables",
+      "Tamarind"
+    ],
+    "steps": [
+      "Cook rice and dal.",
+      "Add boiled veg and masala.",
+      "Temper."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Bisi_Bele_Bath_%28Bisibelebath%29.JPG/1280px-Bisi_Bele_Bath_%28Bisibelebath%29.JPG",
+    "video": "https://www.youtube.com/watch?v=123456",
+    "rating": 4.8,
+    "culturalStory": "Nutritious one-pot meal."
+  },
+  {
+    "id": "5256c463",
+    "title": "Mysore Pak",
+    "state": "Karnataka",
+    "region": "South",
+    "cuisineType": "Dessert",
+    "festival": [
+      "Diwali",
+      "Dussehra"
+    ],
+    "prepTime": "10 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "Besan",
+      "Ghee",
+      "Sugar"
+    ],
+    "steps": [
+      "Roast besan.",
+      "Make sugar syrup.",
+      "Cook and pour hot ghee."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Mysore_pak.jpg/1280px-Mysore_pak.jpg",
+    "video": "https://www.youtube.com/watch?v=123456",
+    "rating": 4.9,
+    "culturalStory": "Royal delicacy from Mysore."
+  },
+  {
+    "id": "95e7cf4b",
+    "title": "Paniyarram",
+    "state": "Tamil Nadu",
+    "region": "South",
+    "cuisineType": "Veg",
+    "festival": [
+      "Pongal"
+    ],
+    "prepTime": "10 mins",
+    "cookTime": "15 mins",
+    "ingredients": [
+      "Dosa batter",
+      "Onion",
+      "Chilies"
+    ],
+    "steps": [
+      "Temper onions.",
+      "Mix in batter.",
+      "Cook in paniyaram pan."
+    ],
+    "image": "https://images.unsplash.com/photo-1589301760014-d929f39ce9b1",
+    "video": "https://www.youtube.com/watch?v=123456",
+    "rating": 4.6,
+    "culturalStory": "Savory breakfast bites."
+  },
+  {
+    "id": "a8f23844",
+    "title": "Avial",
+    "state": "Kerala",
+    "region": "South",
+    "cuisineType": "Veg",
+    "festival": [
+      "Onam"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "Mixed veg",
+      "Coconut",
+      "Yogurt",
+      "Coconut oil"
+    ],
+    "steps": [
+      "Boil veg.",
+      "Grind coconut with cumin.",
+      "Mix with yogurt."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Ayiyal.jpg/1280px-Ayiyal.jpg",
+    "video": "https://www.youtube.com/watch?v=123456",
+    "rating": 4.8,
+    "culturalStory": "Essential Sadya component."
+  },
+  {
+    "id": "1f8719f5",
+    "title": "Litti Chokha",
+    "state": "Bihar",
+    "region": "East",
+    "cuisineType": "Veg",
+    "festival": [
+      "Holi",
+      "Makar Sankranti"
+    ],
+    "prepTime": "30 mins",
+    "cookTime": "40 mins",
+    "ingredients": [
+      "Wheat flour",
+      "Sattu",
+      "Brinjal",
+      "Tomato"
+    ],
+    "steps": [
+      "Make sattu filling.",
+      "Stuff dough and roast.",
+      "Mash roasted brinjal."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Litti_Chokha_2.jpg/1280px-Litti_Chokha_2.jpg",
+    "video": "https://www.youtube.com/watch?v=123456",
+    "rating": 4.8,
+    "culturalStory": "Rustic and smoky dish."
+  },
+  {
+    "id": "a07aa20f",
+    "title": "Khaman",
+    "state": "Gujarat",
+    "region": "West",
+    "cuisineType": "Veg",
+    "festival": [
+      "Navratri"
+    ],
+    "prepTime": "10 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "Chana dal",
+      "Lemon",
+      "Eno"
+    ],
+    "steps": [
+      "Soak dal and grind.",
+      "Ferment and steam.",
+      "Temper."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/SPECIAL_SURATI_KHAMAN.jpg/1280px-SPECIAL_SURATI_KHAMAN.jpg",
+    "video": "https://www.youtube.com/watch?v=123456",
+    "rating": 4.6,
+    "culturalStory": "Soft and fluffy snack."
+  },
+  {
+    "id": "d2d75fe4",
+    "title": "Ghevar Sweet",
+    "state": "Rajasthan",
+    "region": "West",
+    "cuisineType": "Dessert",
+    "festival": [
+      "Raksha Bandhan"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "30 mins",
+    "ingredients": [
+      "Flour",
+      "Ghee",
+      "Milk"
+    ],
+    "steps": [
+      "Make batter.",
+      "Fry in boiling ghee.",
+      "Soak in syrup."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Ghevar_with_Malai_Topping.jpg/1280px-Ghevar_with_Malai_Topping.jpg",
+    "video": "https://www.youtube.com/watch?v=123456",
+    "rating": 4.7,
+    "culturalStory": "Crispy and sweet."
+  },
+  {
+    "id": "bceedcc9",
+    "title": "Dahi Bhalla",
+    "state": "Delhi",
+    "region": "North",
+    "cuisineType": "Street Food",
+    "festival": [
+      "Holi",
+      "Diwali"
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "20 mins",
+    "ingredients": [
+      "Urad dal",
+      "Yogurt",
+      "Chutneys"
+    ],
+    "steps": [
+      "Fry dal batter.",
+      "Soak in water.",
+      "Top with yogurt."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Dahi_bhalla_or_dahi_wada_or_dahi_bada.PNG",
+    "video": "https://www.youtube.com/watch?v=123456",
+    "rating": 4.8,
+    "culturalStory": "Cooling street food."
+  },
+  {
+    "id": "26c2cf08",
+    "title": "Thandai",
+    "state": "Uttar Pradesh",
+    "region": "North",
+    "cuisineType": "Dessert",
+    "festival": [
+      "Holi",
+      "Maha Shivaratri"
+    ],
+    "prepTime": "20 mins",
+    "cookTime": "10 mins",
+    "ingredients": [
+      "Milk",
+      "Almonds",
+      "Melon seeds",
+      "Rose petals",
+      "Saffron"
+    ],
+    "steps": [
+      "Soak nuts.",
+      "Grind to paste.",
+      "Mix with chilled milk."
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Thandai_%28Spiced_Indian_Milk_Drink%29.JPG/1280px-Thandai_%28Spiced_Indian_Milk_Drink%29.JPG",
+    "video": "https://www.youtube.com/watch?v=123456",
+    "rating": 4.9,
+    "culturalStory": "Refreshing festive drink."
+  }
+]
