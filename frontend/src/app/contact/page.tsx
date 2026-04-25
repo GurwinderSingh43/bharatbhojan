@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Send, MessageSquare, Briefcase } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, MessageSquare, Briefcase, User } from 'lucide-react';
 
 export default function ContactPage() {
     return (
@@ -25,11 +25,20 @@ export default function ContactPage() {
                             <div className="space-y-6 text-zinc-600 dark:text-zinc-300 font-medium">
                                 <div className="flex items-center gap-4">
                                     <div className="w-10 h-10 rounded-full bg-orange-50 dark:bg-orange-500/10 flex items-center justify-center shrink-0">
+                                        <User className="w-4 h-4 text-orange-500"/>
+                                    </div>
+                                    <div>
+                                        <div className="text-xs text-zinc-500 uppercase tracking-widest mb-0.5">Contact Person</div>
+                                        <div className="font-semibold text-zinc-800 dark:text-zinc-200">Gurvindersingh</div>
+                                    </div>
+                                </div>
+                                <div className="flex items-center gap-4">
+                                    <div className="w-10 h-10 rounded-full bg-orange-50 dark:bg-orange-500/10 flex items-center justify-center shrink-0">
                                         <Mail className="w-4 h-4 text-orange-500"/>
                                     </div>
                                     <div>
                                         <div className="text-xs text-zinc-500 uppercase tracking-widest mb-0.5">Email</div>
-                                        <a href="mailto:jaideep13130@gmail.com" className="hover:text-orange-500 transition">jaideep13130@gmail.com</a>
+                                        <a href="mailto:gurvindersaggu2002@gmail.com" className="hover:text-orange-500 transition">gurvindersaggu2002@gmail.com</a>
                                     </div>
                                 </div>
                                 <div className="flex items-center gap-4">
